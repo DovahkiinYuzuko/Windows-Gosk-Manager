@@ -8,12 +8,11 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-# GitHub Releases 配布時のデフォルトリポジトリ（公開先に合わせて書き換えてください）
 if ([string]::IsNullOrWhiteSpace($Repo)) {
     if ($env:GOSK_REPO) {
         $Repo = $env:GOSK_REPO
     } else {
-        $Repo = "<OWNER>/Windows-Gosk-Manager"
+        $Repo = "DovahkiinYuzuko/Windows-Gosk-Manager"
     }
 }
 
@@ -86,7 +85,7 @@ if ($Uninstall) {
         Remove-Item -Force $InstallDir
     }
     Write-Host "Uninstalled gosk."
-    exit 0
+    return
 }
 
 New-Item -ItemType Directory -Force -Path $InstallDir | Out-Null
@@ -103,15 +102,13 @@ if ($Local -or $hasLocalRepo) {
     try {
         Write-Host "Building gosk locally..."
         go build -ldflags="-s -w" -trimpath -buildvcs=false -o $exePath ./cmd/gosk
-        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        if ($LASTEXITCODE -ne 0) {
+            throw "go build failed with exit code $LASTEXITCODE"
+        }
     } finally {
         Pop-Location
     }
 } else {
-    if ($Repo -like "*<OWNER>*") {
-        throw "Please set -Repo '<owner>/Windows-Gosk-Manager' (or update the default Repo in install.ps1)."
-    }
-
     $arch = switch ($env:PROCESSOR_ARCHITECTURE) {
         "ARM64" { "arm64" }
         default { "amd64" }
