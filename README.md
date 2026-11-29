@@ -1,6 +1,6 @@
 <h1>
   <img src="./assets/gosk.svg" alt="Gosk icon" width="48" height="48" align="absmiddle" />
-  Windows-Gosk-Manager(`gosk`)
+  Windows-Gosk-Manager(<code>gosk</code>)
 </h1>
 
 ![Go](https://img.shields.io/badge/Go-%3E%3D1.26.0-00ADD8?style=flat-square&logo=go&logoColor=white)
