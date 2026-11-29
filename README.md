@@ -35,7 +35,7 @@ Windows 標準のタスクマネージャーが重かったので作りました
 PowerShell で以下を実行すると、`%USERPROFILE%\.gosk\gosk.exe` へ配置し、ユーザー環境変数 `Path` へ自動登録します（管理者権限不要）。
 
 ```powershell
-irm https://raw.githubusercontent.com/DovahkiinYuzuko/Windows-Gosk-Manager/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/DovahkiinYuzuko/Windows-Gosk-Manager/banana/install.ps1 | iex
 ```
 
 導入後は任意のターミナルから `gosk` で起動できます。

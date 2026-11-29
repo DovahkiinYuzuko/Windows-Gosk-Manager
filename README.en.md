@@ -35,7 +35,7 @@ Built because the default Windows Task Manager felt too heavy. Recommended if yo
 Run the following in PowerShell to place `gosk.exe` in `%USERPROFILE%\.gosk\gosk.exe` and add it to your User `Path` (no administrator privileges required):
 
 ```powershell
-irm https://raw.githubusercontent.com/DovahkiinYuzuko/Windows-Gosk-Manager/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/DovahkiinYuzuko/Windows-Gosk-Manager/banana/install.ps1 | iex
 ```
 
 Once installed, run `gosk` from any terminal:
