@@ -1,0 +1,40 @@
+# project:Windows-Gosk-Manager
+*
+!.gitignore
+# ---AUTO-Generated---
+# .gitignores/.github.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+# .gitignores/assets.gitignore
+!assets/
+!assets/gosk.ico
+!assets/gosk.svg
+!assets/*.png
+# .gitignores/cmd.gitignore
+!cmd/
+!cmd/gosk/
+!cmd/gosk/main.go
+!cmd/gosk/*.syso
+# .gitignores/internal.gitignore
+!internal/
+!internal/i18n/
+!internal/i18n/*.go
+!internal/i18n/locales/
+!internal/i18n/locales/*.json
+
+!internal/sys/
+!internal/sys/*.go
+
+!internal/ui/
+!internal/ui/*.go
+# .gitignores/root.gitignore
+!README.md
+!README.*.md
+!LICENSE.*
+
+!install.ps1
+!run.ps1
+
+!go.sum
+!go.mod
