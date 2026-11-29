@@ -15,6 +15,15 @@ Built because the default Windows Task Manager felt too heavy. Recommended if yo
 
 ![./screenshot.en.png](./assets/screenshot.en.png)
 
+## Table of Contents
+
+- [What It Does](#what-it-does)
+- [Installation](#installation)
+- [Controls](#controls)
+- [Limitations](#limitations)
+- [For Developers](#for-developers)
+- [LICENSE](#license)
+
 ## What It Does
 
 - **Focused 3-column default view**  
